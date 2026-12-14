@@ -1,0 +1,28 @@
+:root{color-scheme:dark;--mint:#69efe0;--line:#ffffff28;--detail:#c0cbe1;--space:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}
+body{margin:0;background:#090f20;color:#f6f8ff;font:16px/1.6 system-ui,-apple-system,"PingFang SC",sans-serif}
+header,footer,section{max-width:1320px;margin:auto;padding:0 var(--space)}
+header,nav,footer,.brand--lockup{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{min-height:90px}
+nav a+ a,footer a+a{margin-left:26px}
+a{color:inherit;text-decoration:none}a:hover{color:var(--mint)}a:focus-visible{outline:3px solid var(--mint);outline-offset:5px}
+.brand--lockup{font-weight:750;font-size:23px;letter-spacing:-.9px}.brand--lockup img{width:44px;margin-right:7px}
+b{color:var(--mint)}
+.hero--sky{background:linear-gradient(90deg,#090f20 0%,#090f20aa 36%,transparent 66%),linear-gradient(0deg,#090f20,transparent 20%),url(sky.png) 65% 50%/cover}
+.hero--sky section{padding-top:clamp(70px,8vw,130px);padding-bottom:115px}
+small{color:var(--mint);font:600 13px/1.6 ui-monospace,monospace;letter-spacing:1.3px}
+h1{font-size:clamp(50px,6.6vw,92px);letter-spacing:-.05em;line-height:1.12;margin:22px 0 25px}
+p{max-width:490px;color:var(--detail);font-size:19px}
+.store--link{display:inline-block;margin:20px 0 10px;background:var(--mint);border-radius:30px;color:#061b29;font-weight:700;padding:13px 26px}.store--link:hover{color:#000;background:white}
+aside,footer,nav{font-size:14px;color:var(--detail)}
+.guide--steps{display:grid;grid-template-columns:1fr 1fr;gap:26px;padding-bottom:46px;padding-top:36px}
+.guide--steps img{display:block;width:100%;border-radius:21px;border:1px solid var(--line)}
+.guide--steps a:hover img{border-color:var(--mint)}
+h2{font-size:23px;line-height:1.35;letter-spacing:-.03em;margin:22px 0 8px}
+article p{font-size:16px;margin:0 0 15px}
+footer{padding-top:28px;padding-bottom:38px;border-top:1px solid var(--line)}
+@media(max-width:760px){
+header{min-height:75px}.brand--lockup{font-size:19px}.brand--lockup img{width:32px}nav a+a{margin-left:14px}
+.hero--sky{background:linear-gradient(0deg,#090f20 2%,transparent 53%,#090f20cc 82%),url(sky.png) 76% 100%/auto 340px no-repeat}
+.hero--sky section{padding-top:30px;padding-bottom:245px}
+p{font-size:17px}.guide--steps{display:block;padding-top:0}article{margin-bottom:35px}footer{display:block}footer nav{margin-top:16px;justify-content:flex-start}}
